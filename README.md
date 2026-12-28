@@ -77,6 +77,29 @@ No additional dependencies or build tools are required.
 
 **[Visit My Portfolio](https://giovanna-baroni-portifolio.netlify.app/)**
 
+## 🤖 AI-Assisted Development
+
+AI tools were used throughout the development process as assistants for problem-solving, visual implementation and code documentation.
+
+**Claude (Anthropic)**
+
+Assisted with specific development tasks, including:
+
+- **SVG Illustrations:** Created all decorative star illustrations in SVG format based on visual references and images I provided.
+- **Carousel Improvements:** Helped identify and fix bugs related to project transitions, movement and carousel functionality.
+- **Visual Effects:** Implemented the parallax effect for decorative background stars and the interactive star trail that follows the mouse cursor.
+- **Contact Form:** Helped troubleshoot email submission issues with FormSubmit and recommended migrating to Web3Forms for a more reliable integration.
+
+**GitHub Copilot (VS Code)**
+
+Used to review and rewrite code comments, making the documentation clearer, more consistent and easier for other developers to understand.
+
+**ChatGPT (OpenAI)**
+
+Used to refine the English writing throughout the README, improving grammar, clarity, readability and overall presentation to ensure the project documentation was more professional and accessible.
+
+*All AI-assisted implementations were integrated into the project as part of my development and learning process.*
+
 ## 📬 Contact
 
 - **GitHub:** [GiovannaBaroni7](https://github.com/GiovannaBaroni7)
@@ -85,5 +108,5 @@ No additional dependencies or build tools are required.
 ---
 
 <p align="center">
-  Developed with 💜 by Giovanna Baroni
+  Developed with 🩷 by Giovanna Baroni
 </p>
