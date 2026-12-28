@@ -1,0 +1,62 @@
+/* ===== Estrelas Y2K ===== */
+
+/* Mantém as seções como área do efeito e o conteúdo acima da decoração */
+section:not(#hero), footer { position: relative; overflow: hidden; }
+section .wrap { position: relative; z-index: 1; }
+
+/* Configuração das estrelas posicionadas no fundo das seções */
+.deco {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  transform: translateY(var(--py, 0px));
+  will-change: transform;
+}
+#hero .deco { z-index: 1; }
+
+/* Estrela com tamanho e animação configuráveis */
+.ystar {
+  position: relative;
+  width: calc(var(--s) * 1px);
+  aspect-ratio: 1;
+  animation: twinkle var(--d, 6s) ease-in-out infinite alternate;
+}
+.ystar svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.ystar.glow svg { filter: drop-shadow(0 0 7px currentColor); }
+.ystar.spin3d svg { animation: spin 40s linear infinite; }
+
+/* Brilho pontilhado ao redor das estrelas */
+.ystar.ht::before {
+  content: "";
+  position: absolute;
+  inset: -38%;
+  background: radial-gradient(currentColor 1.1px, transparent 1.7px) 0 0 / 6px 6px;
+  -webkit-mask: radial-gradient(circle, #000 20%, transparent 64%);
+  mask: radial-gradient(circle, #000 20%, transparent 64%);
+  opacity: 0.85;
+}
+
+/* Piscar e variar levemente a inclinação da estrela */
+@keyframes twinkle {
+  from { transform: scale(0.92) rotate(-6deg); opacity: 0.75; }
+  to   { transform: scale(1.08) rotate(6deg);  opacity: 1; }
+}
+
+/* Rastro de estrelinhas que acompanha o mouse */
+.spark {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  font-size: 15px;
+  line-height: 1;
+  animation: sp 0.9s ease-out forwards;
+}
+@keyframes sp {
+  to { transform: translate(var(--dx), var(--dy)) scale(0.2) rotate(140deg); opacity: 0; }
+}
+
+/* Reduz as estrelas e remove elementos secundários em telas menores */
+@media (max-width: 820px) {
+  .deco { zoom: 0.6; }
+  .deco.hm { display: none; }
+}

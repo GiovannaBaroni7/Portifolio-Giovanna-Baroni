@@ -1,0 +1,85 @@
+/* ===== Carrossel de projetos ===== */
+
+/* Área do carrossel e quantidade aproximada de cards visíveis */
+.carousel {
+  --gap: 26px;
+  --vis: 3.5;   /* cards visíveis: 3 inteiros + metade do 4º */
+  --gaps: 3;    /* espaços entre os cards inteiros visíveis */
+  position: relative;
+  padding: 0 56px;
+}
+
+/* Recorta a faixa visível sem mostrar cards fora da área */
+.carousel .viewport {
+  overflow: hidden;
+  padding: 24px 0;
+  margin: -24px 0;
+}
+
+/* Faixa que desliza horizontalmente pelo JavaScript */
+.carousel .grid {
+  display: flex;
+  gap: var(--gap);
+  grid-template-columns: none;
+  transition: transform 0.55s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+/* Largura responsiva de cada card */
+.carousel .proj {
+  flex: 0 0 calc((100% - var(--gaps) * var(--gap)) / var(--vis));
+  min-width: 0;
+}
+
+/* Mantém os cards visíveis; evita que a animação geral os oculte */
+.carousel .rv { opacity: 1; transform: none; }
+
+/* Botões de navegação do carrossel */
+.arrow {
+  position: absolute;
+  top: 50%;
+  width: 44px;
+  height: 64px;
+  margin-top: -32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+  transition: transform 0.25s, color 0.25s, opacity 0.25s;
+}
+.arrow svg { width: 100%; height: 100%; }
+.arrow.prev { left: 0; }
+.arrow.next { right: 0; }
+.arrow:hover:not(:disabled) { color: var(--a1); transform: scale(1.18); }
+.arrow:disabled { opacity: 0.2; cursor: default; }
+
+/* Efeito de inclinação e entrada dos cards */
+.tilt {
+  transition: transform 0.15s ease-out, box-shadow 0.3s, border-color 0.3s !important;
+  transition-delay: 0s !important;
+}
+.tilt.rv:not(.in) {
+  transition: opacity 0.8s, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) !important;
+}
+
+/* Tablet: 2 cards inteiros e meio do próximo */
+@media (max-width: 1000px) {
+  .carousel { --vis: 2.5; --gaps: 2; }
+}
+
+/* Celular: 1 card inteiro e um pedaço do próximo */
+@media (max-width: 640px) {
+  .carousel { --vis: 1.15; --gaps: 1; padding: 0; }
+  .arrow {
+    width: 38px; height: 38px; margin-top: -19px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    padding: 8px;
+  }
+  .arrow.prev { left: -6px; }
+  .arrow.next { right: -6px; }
+}

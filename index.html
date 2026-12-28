@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Giovanna Baroni · Portfólio</title>
+<meta name="description" content="Portfólio de Giovanna Baroni, estudante de Análise e Desenvolvimento de Sistemas.">
+<meta property="og:title" content="Giovanna Baroni · Portfólio">
+<meta property="og:description" content="Estudante de ADS, projetos e experiências.">
+<meta property="og:image" content="imagens/minhafoto.png">
+<link rel="icon" href="imagens/estrelinha.png">
+
+<!-- Dependências externas e estilos principais -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="estrelas.css">
+<link rel="stylesheet" href="estrela3d.css">
+<script src="estrelas.js" defer></script>
+<link rel="stylesheet" href="carrossel.css">
+<script src="carrossel.js" defer></script>
+<script src="script.js" defer></script>
+
+</head>
+<body>
+<!-- Barras decorativas controladas pelo JavaScript -->
+<div id="bar"></div><div id="glow"></div>
+
+<!-- Navegação fixa e controles de tema/menu -->
+<nav><div class="wrap">
+  <a href="#hero" class="logo">Giovanna Baroni</a>
+  <div class="links" id="links">
+    <a href="#sobre">Sobre</a><a href="#iniciativas">Iniciativas</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+  </div>
+  <div class="ctrl">
+    <button class="ibtn" id="theme" aria-label="Alternar tema claro e escuro">🌙</button>
+    <button class="ibtn" id="menu" aria-label="Abrir menu">☰</button>
+  </div>
+</div></nav>
+
+<!-- Apresentação principal -->
+<header id="hero">
+  <!-- Elementos decorativos de fundo -->
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="dots d1"></div><div class="dots d2"></div>
+  <svg class="poly p1" viewBox="0 0 200 200"><g><polygon points="100,10 170,45 190,120 140,180 60,180 10,120 30,45"/><path d="M100 10L60 180M100 10L140 180M30 45L170 45M10 120L190 120M30 45L140 180M170 45L60 180M10 120L100 10M190 120L100 10"/></g></svg>
+  <svg class="poly p2" viewBox="0 0 200 200"><g><polygon points="100,10 170,45 190,120 140,180 60,180 10,120 30,45"/><path d="M100 10L60 180M100 10L140 180M30 45L170 45M10 120L190 120M30 45L140 180M170 45L60 180"/></g></svg>
+  <div class="wrap hero-in">
+    <div>
+      <span class="hi">👋 Hello World!</span>
+      <h1>Giovanna Baroni</h1>
+      <div class="role"><span id="type"></span><span class="cursor"></span></div>
+      <p class="lead">Transformo ideias em sistemas e interfaces que fazem sentido. 
+        Aqui você encontra minha trajetória, meus projetos e como falar comigo.</p>
+      <div class="cta"><a class="btn fill" href="#projetos">Ver projetos</a><a class="btn ghost" href="#contato">Vamos conversar</a></div>
+    </div>
+    
+    <div class="photo"><div id="myphoto"></div></div>
+  </div>
+  <div class="scroll"></div>
+</header>
+
+<!-- Biografia, tecnologias e redes sociais -->
+<section id="sobre">
+  <div class="wrap">
+  <span class="tag rv">Quem sou eu</span><br><h2 class="rv">Sobre mim</h2>
+  <div class="about">
+    <div class="card rv tilt">
+      <p>Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade Positivo, em Curitiba - PR, 
+        e formada como Técnica em Desenvolvimento de Sistemas pelo CEEP. Minha relação com a tecnologia começou 
+        aos 14 anos e, desde então, a curiosidade de entender como as coisas funcionam se transformou em vontade 
+        de criar minhas próprias soluções.</p>
+
+      <p>Gosto de explorar novas tecnologias, desenvolver projetos e encontrar maneiras criativas de resolver problemas. 
+        Tenho interesse especialmente em desenvolvimento de software, desenvolvimento web e inteligência artificial.</p>
+
+      <p>Acredito que a tecnologia vai muito além de escrever código, é sobre transformar ideias em experiências, facilitar 
+        processos e criar soluções que façam a diferença. Estou sempre buscando aprender, evoluir e transformar conhecimento em prática.</p>
+      
+      <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span>
+        <span class="chip">JavaScript</span><span class="chip">Python</span>
+        <span class="chip">Java</span><span class="chip">SQL</span><span class="chip">Git</span> 
+        <span class="chip">C</span><span class="chip">C#</span></div>
+    </div>
+    <div class="card rv tilt">
+      <h3>Minhas redes</h3>
+      <div class="soc">
+        <a href="https://www.linkedin.com/in/giovanna-gouveia-baroni/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+        <a href="https://github.com/GiovannaBaroni7" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        <a href="https://drive.google.com/file/d/1ArPyvgH0P0ImhQDL3lbtL0IvIunCOaf2/view?usp=drive_link" target="_blank" rel="noopener">Currículo em PDF <span>⬇</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="card stat rv"><b data-n="4">0</b><span>Projetos</span></div>
+    <div class="card stat rv"><b data-n="9">0</b><span>Tecnologias</span></div>
+  </div>
+  </div>
+</section>
+
+<!-- Linha do tempo de formação e experiências -->
+<section id="iniciativas" style="background:var(--surface2)"><div class="wrap">
+  <span class="tag rv">Trajetória</span><br><h2 class="rv">Iniciativas e experiências</h2>
+  <div class="tl" id="tl">
+
+    <div class="card rv tilt">
+      <div class="meta">2026 · Atualmente – Universidade Positivo</div>
+      <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+      <ul><li>Desenvolvimento de software </li> 
+          <li>Análise de sistemas</li> 
+          <li>Resolução de problemas tecnológicos.</li>
+      </ul>
+
+    </div>
+    <div class="card rv tilt" style="margin-top:22px">
+      <div class="meta">2024 · 2026 – Localiza&amp;Co</div>
+      <h3>Jovem Aprendiz</h3>
+      <ul>
+          <li>Apoio às rotinas administrativas do setor seminovos</li>
+          <li>Auxílio na organização de documentos e arquivos</li>
+          <li>Criação de anúncios com auxílio de Inteligência Artificial</li>
+          <li>Atualização de planilhas e sistemas internos</li>
+          <li>Atendimento a clientes e fornecedores</li>
+      </ul>
+    </div>
+    <div class="card rv tilt" style="margin-top:22px">
+      <div class="meta"> 2022 · 2024 – CEEP</div>
+      <h3>Desenvolvimento de Sistemas</h3>
+      <ul>
+          <li>Formação técnica integrada ao Ensino Médio</li>
+          <li>Desenvolvimento de conhecimentos em lógica de programação.</li>
+          <li>Desenvolvimento web</li>
+        </ul>
+    </div>
+    
+  </div>
+</div></section>
+
+<!-- Carrossel de projetos -->
+<section id="projetos"><div class="wrap">
+  <span class="tag rv">Portfólio</span><br><h2 class="rv">Projetos</h2>
+
+  <div class="carousel" id="car">
+  <button class="arrow prev" aria-label="Projeto anterior"><svg viewBox="0 0 24 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8 5 32l14 24"/></svg></button>
+
+  <div class="viewport">
+    <div class="grid">
+      <article class="card proj rv tilt">
+        <div class="shot" style="background-image: url('imagens/Inspiral.png');"> </div>
+        <div class="pb">
+          <h3>Inspiral — Sistema de Gestão para Brechós</h3>
+          <p>
+            Inspiral é um sistema de gestão para brechós, desenvolvido como projeto acadêmico em grupo. <br>
+            Tecnologias: HTML, CSS e JavaScript.
+          </p>
+          <a class="more" href="https://inspiral-brecho.netlify.app/" target="_blank" rel="noopener">Ver Site →</a>
+        </div>
+      </article>
+      <!--copiar inicio-->
+      <article class="card proj rv tilt">
+        <div class="shot" style="background-image: url('imagens/PYTHON.png');"> </div>
+        <div class="pb">
+          <h3>Sistema de Controle de Estacionamento</h3>
+          <p>
+            Sistema para controle de estacionamento que registra a entrada e saída de veículos. Controla horários
+            e calcula automaticamente as tarifas. Implementação de regras de capacidade máxima e lógica de funcionamento.
+          </p>
+          <a class="more" href="https://github.com/GiovannaBaroni7/Sistema-de-Controle-de-Estacionamento-em-Python" 
+          target="_blank" rel="noopener">Ver no GitHub →</a>
+        </div>
+      </article>
+      <!--copiar fim-->
+      <article class="card proj rv tilt">
+        <div class="shot" style="background-image: url('imagens/copilot.avif');"> </div>
+        <div class="pb">
+          <h3>Diretor Auto Premium — Agente de Inteligência Artificial</h3>
+          <p>
+            Agente de IA utilizado para a automatização da criação de anúncios de veículos para a Localiza.
+            Tecnologias: Microsoft Copilot.
+          </p>
+        </div>
+      </article>
+
+      <article class="card proj rv tilt">
+        <div class="shot" style="background-image: url('imagens/Em_andamento.png');"> </div>
+        <div class="pb">
+          <h3>Site de Controle de mesa RPG</h3>
+          <p>
+            Site para vizualização de fichas de RPG totalmente customizável conforme 
+            necessidade do mestre e jogadores.
+          </p>
+        </div>
+      </article>
+      <!--colar mais-->
+    </div>
+  </div>
+  <button class="arrow next" aria-label="Próximo projeto"><svg viewBox="0 0 24 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l14 24L5 56"/></svg></button>
+  </div>
+  </div>
+</div></section>
+
+<!-- Formulário de contato -->
+<section id="contato" style="background:var(--surface2)"><div class="wrap">
+  <span class="tag rv">Contato</span><br><h2 class="rv">Vamos nos conectar!</h2>
+  <form class="rv" id="form">
+    <div><label for="n">Nome completo</label><input id="n" required></div>
+    <div><label for="e">E-mail</label><input id="e" type="email" required></div>
+    <div class="full"><label for="m">Mensagem</label><textarea id="m" required></textarea></div>
+    <div class="full"><button class="send" type="submit">Enviar mensagem ✦</button></div>
+  </form>
+</div></section>
+
+<footer>
+  <h3>Giovanna Baroni</h3>
+  <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
+  <div class="f"><a href="https://github.com/GiovannaBaroni7" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/giovanna-gouveia-baroni/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/giovannabaroni/" target="_blank" rel="noopener">Instagram</a></div>
+  <small>© 2026 Giovanna Baroni. Todos os direitos reservados.</small>
+</footer>
+</body>
+</html>
